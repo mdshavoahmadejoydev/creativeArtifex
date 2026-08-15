@@ -25,29 +25,96 @@
       </div>
       
       <nav class="flex items-center justify-end w-3/4">
-        <ul class="flex ">
-          <li class="ml-6"><a href="#" class="text-white text-lg font-sans font-semibold  hover:text-red-500 duration-150">Home</a></li>
+        <ul class="flex">
+          <li class="ml-6"><a href="#" class="text-white text-lg font-sans font-semibold py-[37px]  hover:text-red-500 duration-150">Home</a></li>
 
-          <li class="ml-6 relative"><a href="#" class="text-white text-lg font-sans font-semibold  hover:text-red-500 duration-150">Services <i class="fa-solid fa-sort-down text-lg"></i></a>
-            <ul class="absolute top-[62px] left-[-20px] w-56 bg-sky-500 border-t-2 border-red-600 border-solid">
-              <li class=""><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Graphics & Design</a></li>
-              <li class=""><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">UI/UX Design</a></li>
+          <li class="ml-6 relative group/services"><a href="#" class="text-white text-lg font-sans font-semibold py-[37px]  hover:text-red-500 duration-150">Services <i class="fa-solid fa-sort-down text-lg"></i></a>
+
+            <ul class="absolute top-[62px] left-[-20px] w-56 bg-sky-500 border-t-2 border-red-600 border-solid rounded-b-3xl hidden group-hover/services:block">
+
+
+              <li class="relative group/graphics"><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Graphics & Design <i class="fa-solid fa-sort-down text-lg"></i> </a>
+              
+                <ul class="absolute top-[-5px] left-[224px] w-56 bg-sky-500 border-t-2 border-red-600 border-solid pb-2 rounded-b-xl hidden    group-hover/graphics:block">
+                  <li><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Logo Design</a></li>
+                  <li><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Cover Design</a></li>
+                  <li><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Flyer Design</a></li>
+                  <li><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Ads Design</a></li>
+                  <li><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Thumbnail Design</a></li>
+                  <li><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Business Card Design</a></li>
+                  <li><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Poster Design</a></li>
+                </ul>
+              
+              </li>
+
+
+              <li class="relative group/uiux"><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">UI/UX Design <i class="fa-solid fa-sort-down text-lg"></i> </a>
+              
+                <ul class="absolute top-[-44px] left-[224px] w-56 bg-sky-500 border-t-2 border-red-600 border-solid pb-2 rounded-b-xl hidden    group-hover/uiux:block">
+                  <li><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Apps Design</a></li>
+                  <li><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Website Design</a></li>
+                  <li><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Desktop Software design</a></li>
+                </ul>
+              </li>
+
+
               <li class=""><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Website Development</a></li>
               <li class=""><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Software Development</a></li>
               <li class=""><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Mobile Application Development</a></li>
               <li class=""><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">WordPress Development</a></li>
               <li class=""><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Shopify Store Design & Development</a></li>
+
+              <div class="flex justify-center my-4">
+                <button class="bg-violet-950 border-2 border-white border-solid px-6 py-2 text-white text-2xl font-bold italic rounded-full   hover:bg-red-800 duration-150">Monthly Hire</button>
+              </div>
+
             </ul>          
           </li>
 
 
-          <li class="ml-6"><a href="#" class="text-white text-lg font-sans font-semibold  hover:text-red-500 duration-150">Templates <i class="fa-solid fa-sort-down text-lg"></i></a></li>
+          <li class="ml-6 relative group/templates"><a href="#" class="text-white text-lg font-sans font-semibold py-[37px]  hover:text-red-500 duration-150">Templates <i class="fa-solid fa-sort-down text-lg"></i></a>
+          
+            <ul
+              class="absolute top-[62px] left-[-20px] pb-4  w-56 bg-sky-500 border-t-2 border-red-600 border-solid rounded-b-3xl hidden  group-hover/templates:block">
+            
+            
+              <li class="relative group/graphics"><a
+                  class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block"
+                  href="#">UI/UX Design <i class="fa-solid fa-sort-down text-lg"></i> </a>
+            
+                <ul
+                  class="absolute top-[-5px] left-[224px] w-56 bg-sky-500 border-t-2 border-red-600 border-solid pb-2 rounded-b-xl hidden    group-hover/graphics:block">
+                  <li><a
+                      class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block"
+                      href="#">Apps Design</a></li>
+                  <li><a
+                      class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block"
+                      href="#">Website Design</a></li>
+                  <li><a
+                      class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block"
+                      href="#">Desktop Software design</a></li>
+                </ul>
+           
+              </li>
+            
+              <li class="relative group/uiux"><a
+                  class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block"
+                  href="#">Cover Design</a>
+              </li>
+
+
+              <li class=""><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Ads Design</a></li>
+              <li class=""><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Thumbel Design</a></li>
+              <li class=""><a class="text-white text-lg font-sans font-semibold    py-[3px] px-3 my-1 w-full hover:bg-sky-400 duration-150 block" href="#">Business Card Design</a></li>
+            </ul>
+          
+          </li>
 
           
-          <li class="ml-6"><a href="#" class="text-white text-lg font-sans font-semibold  hover:text-red-500 duration-150">Reviews</a></li>
-          <li class="ml-6"><a href="#" class="text-white text-lg font-sans font-semibold  hover:text-red-500 duration-150">Products</a></li>
-          <li class="ml-6"><a href="#" class="text-white text-lg font-sans font-semibold  hover:text-red-500 duration-150">Team</a></li>     
-          <li class="ml-6"><a href="#" class="text-white text-lg font-sans font-semibold  hover:text-red-500 duration-150">Contact</a></li>     
+          <li class="ml-6"><a href="#" class="text-white text-lg font-sans font-semibold py-[37px]  hover:text-red-500 duration-150">Reviews</a></li>
+          <li class="ml-6"><a href="#" class="text-white text-lg font-sans font-semibold py-[37px]  hover:text-red-500 duration-150">Products</a></li>
+          <li class="ml-6"><a href="#" class="text-white text-lg font-sans font-semibold py-[37px]  hover:text-red-500 duration-150">Team</a></li>     
+          <li class="ml-6"><a href="#" class="text-white text-lg font-sans font-semibold py-[37px]  hover:text-red-500 duration-150">Contact</a></li>     
         </ul>
         <div class="logIn ml-9">
           <a href="#"><i class="fa-regular fa-circle-user text-white text-3xl  hover:text-red-500 duration-150"></i></a>
