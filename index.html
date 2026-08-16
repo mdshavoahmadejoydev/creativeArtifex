@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Creative Artifex</title>
 
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   
   <script src="https://cdn.tailwindcss.com"></script>
@@ -16,7 +18,7 @@
   <!-- ===============================
   header start 
   =============================== -->
-  <header class="bg-slate-950 w-full border-b-2 border-slate-600 border-solid  sticky top-0 w-full">
+  <header class="bg-slate-950 w-full border-b-2 border-slate-600 border-solid  sticky top-0 w-full z-50">
     <div class="container m-auto flex">
       <div class="w-1/4 py-5">
         <div class="h-14">
@@ -117,7 +119,7 @@
           <li class="ml-6"><a href="#" class="text-white text-lg font-sans font-semibold py-[37px]  hover:text-red-500 duration-150">Contact</a></li>     
         </ul>
         <div class="logIn ml-9">
-          <a href="#"><i class="fa-regular fa-circle-user text-white text-3xl  hover:text-red-500 duration-150"></i></a>
+          <a href="#"><i class="fa-regular fa-circle-user text-white text-3xl py-[30px]  hover:text-red-500 duration-150"></i></a>
         </div>
       </nav>
     </div>
@@ -131,8 +133,43 @@
     hero start
     ============================ -->
 
-    <section class="bg-[url('./img/herroImg.png')] bg-cover bg-center w-full h-[700px]">
+    <section class="bg-[url('./img/herroImg.png')] bg-cover bg-center w-full h-[700px]  relative overflow-hidden">
+      <div class="container m-auto">
+        <div>
+          <h6 class="font-['Poppins'] font-semibold text-7xl text-white w-[1018px] leading-[107px] mt-14 mb-6  inline-block">
+            A Clean and Smart Solution Designed to Grow Your Business
+          </h6>
+          <div class="buttonContainer">
+            <button class="bg-violet-700 border-2 border-white border-solid px-10 py-2 text-white text-4xl font-bold italic rounded-full block mb-5  hover:bg-red-800 duration-150 ">
+              Hire Us
+            </button>
+            <button class="bg-violet-950 border-2 border-white border-solid px-6 py-2 text-white text-2xl font-['Poppins'] font-bold italic rounded-full mb-14   hover:bg-red-800 duration-150">
+              Schedule A Meeting
+            </button>
+          </div>
+          <p class="text-xl font-['Poppins'] text-slate-300 font-medium w-[800px]">
+            Creative Artifex provides creative and technology-driven services that help businesses grow through impactful design, powerful software, and engaging digital experiences.
+          </p>
+        </div>
 
+        <div class="imgContainer w-[514px] absolute right-1 top-0">
+          <img class="w-full" src="./img/herroMen.png" alt="img......">
+        </div>
+
+        <div class="searchBox absolute left-1/2 top-1/2 -translate-x-1/2">
+          <div class="w-[335px]">
+            <div class="w-full flex mb-4">
+              <input type="text" placeholder="Search your services..."
+                class="w-4/5 bg-white pl-6 pr-2 py-3 pr-12 rounded-l-full outline-none text-2xl font-['Poppins'] font-medium text-gray-600 placeholder:text-gray-600 font-['Poppins'] font-medium" />
+              <i
+                class="fa-solid fa-magnifying-glass w-1/5 text-2xl text-gray-600 bg-white px-3 py-3 rounded-r-full flex items-center justify-center   hover:hover:text-red-500 duration-150"></i>
+            </div>
+            <div class="w-full flex justify-center">
+              <button class="text-2xl font-['Poppins'] font-bold px-9 py-1 text-white bg-blue-800 rounded-full border-2 border-cyan-400    hover:hover:border-red-500 duration-150">ORDER NOW</button>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
 
